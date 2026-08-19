@@ -1,0 +1,2 @@
+# ChatCommand-NoCheats
+ChatCommand-NoCheats
